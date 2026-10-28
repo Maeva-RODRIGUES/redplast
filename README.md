@@ -51,7 +51,7 @@
 
 ### **Découvrez l'application en action !**
 
-👉 **[Voir la démo][https://redplast.netlify.app/]**
+👉 **[Voir la démo][https://redplast.netlify.app/]** (abonnement railway annulé, donc démo non visible)
 
 *Testez toutes les fonctionnalités directement dans votre navigateur*
 
@@ -188,7 +188,7 @@ npm run dev
 | `GET` | `/api/protocols/` | 📋 Liste tous les protocoles |
 | `POST` | `/api/protocols/` | ➕ Créer un nouveau protocole |
 | `GET` | `/api/protocols/{id}/` | 🔍 Détails d'un protocole |
-| `PUT` | `/api/protocols/{id}` | 🔄 Met à jour un protocole |
+| `PUT` | `/api/protocols/{id}/` | 🔄 Met à jour un protocole |
 | `DELETE` | `/api/protocols/{id}/` | 🗑️ Supprime un protocole |
 
 
